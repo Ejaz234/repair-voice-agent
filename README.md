@@ -77,9 +77,9 @@ One saved document, and cases sent to a human:
 - [Integration design](docs/integration.md)
 - [Test results](docs/test_results.md)
 - [JSONL samples](data/samples.jsonl)
-- Demo video: ADD_LINK
-- Successful LangSmith trace: ADD_LINK
-- Failed LangSmith trace: ADD_LINK
+- Demo video: (https://youtu.be/kK5KGz9guaw)
+- Successful LangSmith trace: (https://aws.smith.langchain.com/public/3475af58-f5c6-4e4c-bbe8-c3a8a5df61ad/r/01a2b840-713a-718a-9a57-10ae013f0936?start_time=2026-12-27T16%3A06%3A00.762579Z)
+- Failed LangSmith trace: (https://aws.smith.langchain.com/public/3475af58-f5c6-4e4c-bbe8-c3a8a5df61ad/r/01a2b840-713a-718a-9a57-10ae013f0936?start_time=2026-12-27T16%3A06%3A00.762579Z)
  
 ## Limitations
 - No real telephony or speech input.
