@@ -1,0 +1,5 @@
+Visit charge: the inspection visit costs Rs 299.
+Repair cost: the final cost is known only after the technician inspects the appliance.
+Appliances: we repair AC, fridge, washing machine, microwave and geyser.
+Timings: visit slots are 10-12, 12-2, 2-4 and 4-6.
+Warranty: repairs have a 30 day service warranty.
